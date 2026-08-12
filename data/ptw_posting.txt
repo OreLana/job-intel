@@ -1,0 +1,44 @@
+Software Developer
+Calgary (Rocky View County), AB
+
+Build Software That Powers a National Business
+At PTW Energy Services, you'll build software that supports thousands of employees and helps drive operations across Canada. From enterprise applications and ERP enhancements to automation and system integrations, your work will have a direct impact on how our business operates every day.
+
+We're looking for a Software Developer who enjoys solving complex problems, building practical solutions, and collaborating with teams across the organization. If you're excited by meaningful projects, continuous learning, and the opportunity to see your work make a real difference, we'd love to hear from you.
+
+What You'll Do
+Design, develop, and maintain enterprise applications and ERP solutions
+Build new features using C#, SQL, JavaScript, HTML, and Visual Basic
+Develop and optimize SQL databases and back-end systems
+Work with business stakeholders to transform ideas into technical solutions
+Troubleshoot, test, deploy, and continuously improve applications
+Contribute to automation, system integrations, and process improvement initiatives
+What You'll Bring
+35 years of software development experience
+Degree or diploma in Computer Science, Software Engineering, Information Systems, or a related field
+Experience with:
+C#
+SQL
+HTML
+JavaScript
+Visual Basic
+MVC Architecture
+Visual Studio and Team Foundation Server (TFS)
+Strong problem-solving, communication, and collaboration skills
+Nice to Have
+ERP development or implementation experience
+Experience with business or financial systems
+Industrial, construction, or multi-site business experience
+Automation or process improvement experience
+Why Join PTW?
+You'll join a collaborative IT team where your ideas are valued and your work has visible impact. Rather than supporting a single application, you'll contribute to a variety of projects that help modernize technology and improve how our business operates.
+
+We offer:
+
+Competitive compensation
+Comprehensive benefits package
+Career growth and professional development
+Exposure to enterprise systems and business-critical applications
+Diverse, hands-on projects with real business impact
+A collaborative, supportive team environment
+Stable employment with a growing Canadian organization
